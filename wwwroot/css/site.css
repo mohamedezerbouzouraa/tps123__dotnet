@@ -1,0 +1,58 @@
+.table-centered {
+    width: 80%;
+    margin: 2rem auto;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.table-centered th,
+.table-centered td {
+    padding: 0.75rem 1rem;
+    vertical-align: middle;
+}
+
+.table-centered thead th {
+    background-color: #212529;
+    color: #fff;
+}
+
+.table-centered thead th a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.detail-card {
+    max-width: 640px;
+    margin: 2rem auto;
+    padding: 1.5rem 2rem;
+    border: 1px solid #dee2e6;
+    border-radius: 0.5rem;
+    background-color: #fff;
+}
+
+.detail-card dt {
+    width: 30%;
+    font-weight: 600;
+}
+
+.detail-card dd {
+    margin-left: 32%;
+}
+
+.form-card {
+    max-width: 560px;
+    margin: 2rem auto;
+}
+
+.pager {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.review-item {
+    border-bottom: 1px solid #e9ecef;
+    padding: 0.75rem 0;
+}
